@@ -5,12 +5,13 @@ affaan-m/ecc laravel-patterns rust-testing
 android/skills jetpack-compose-performance
 angular/angular angular-developer
 antfu/skills vitest
-anthropics/knowledge-work-plugins testing-strategy
+anthropics/knowledge-work-plugins metrics-review roadmap-update synthesize-research testing-strategy write-spec
 anthropics/skills frontend-design mcp-builder webapp-testing
 apollographql/skills graphql-operations graphql-schema rust-best-practices
 aws/agent-toolkit-for-aws aws-cdk aws-containers aws-iam aws-serverless
 callstackincubator/agent-skills react-native-best-practices
 cloudflare/security-audit-skill security-audit
+coreyhaines31/marketingskills analytics competitor-profiling content-strategy copy-editing copywriting cro emails launch pricing product-marketing seo-audit
 currents-dev/playwright-best-practices-skill playwright-best-practices
 cypress-io/ai-toolkit cypress-author
 dbt-labs/dbt-agent-skills adding-dbt-unit-test using-dbt-for-analytics-engineering
@@ -28,6 +29,7 @@ microsoft/playwright-cli playwright-cli
 mongodb/agent-skills mongodb-query-optimizer
 obra/superpowers systematic-debugging verification-before-completion
 openai/skills jupyter-notebook
+phuryn/pm-skills prioritization-frameworks user-stories
 redis/agent-skills redis-core
 samber/cc-skills-golang golang-code-style golang-concurrency golang-error-handling golang-testing
 stripe/ai stripe-best-practices
