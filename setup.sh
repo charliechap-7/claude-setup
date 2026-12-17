@@ -43,12 +43,16 @@ pip install -q pytest-cov==7.1.0 hypothesis==6.177.1 anthropic==2.22.0 mcp==2.3.
   dbt-core==1.12.8 dbt-duckdb==1.12.0 jupyter==1.1.1 huggingface_hub==2.8.0 gradio==6.33.1 || fail "python packages"
 
 # --- Tools: Node ---
-npm install -g @playwright/cli@0.1.26 cypress@16.6.0 aws-cdk@2.1151.0 @sveltejs/mcp@0.1.31 || fail "node tools"
+npm install -g @playwright/cli@0.1.26 cypress@16.6.0 aws-cdk@2.1151.0 @sveltejs/mcp@0.1.31 firebase-tools@16.0.0 wrangler@4.175.0 || fail "node tools"
 
 # --- Tools: Go (go install checks each module against the Go checksum database) ---
 GOBIN=/usr/local/bin go install github.com/cweill/gotests/gotests@v1.10.0 || fail gotests
 # Helm has no GitHub-hosted binaries, so it is built from source (about 1.5 minutes)
 GOBIN=/usr/local/bin go install helm.sh/helm/v4/cmd/helm@v4.3.3 || fail helm
+
+# Azure CLI in its own virtualenv, so its pinned dependencies can't clash with the packages above
+( set -e; python3 -m venv /opt/azure-cli; /opt/azure-cli/bin/pip install -q azure-cli==2.94.1
+  ln -sf /opt/azure-cli/bin/az /usr/local/bin/az ); [ $? -eq 0 ] || fail "azure cli"
 
 # --- Tools: .NET (Ubuntu's signed package archive) ---
 ( export DEBIAN_FRONTEND=noninteractive; apt-get update -qq && apt-get install -y -qq dotnet-sdk-10.0 ) || fail dotnet
@@ -90,6 +94,11 @@ get() { curl -sSfL --retry 3 -o "$3" "$1" && echo "$2  $3" | sha256sum -c --quie
       5a5ecf23529ccf93135bc7e5b0c1cd5126ecf5f2672e22eed1556a0ab74abb87 k6.tgz
     tar xzf k6.tgz; install -m755 k6-v2.4.0-linux-amd64/k6 /usr/local/bin/
   fi ); [ $? -eq 0 ] || fail k6
+
+# Azure Developer CLI (used by the azure-prepare and azure-deploy skills)
+( set -e; get https://github.com/Azure/azure-dev/releases/download/azure-dev-cli_1.41.0/azd-linux-amd64.tar.gz \
+    fe64f8862ddc63516ab4a85df13c9fcbead36bbf09acb239291915434a725d55 "$T/azd.tgz"
+  mkdir "$T/azd"; tar xzf "$T/azd.tgz" -C "$T/azd"; install -m755 "$T/azd/azd-linux-amd64" /usr/local/bin/azd ); [ $? -eq 0 ] || fail azd
 
 # Foundry: forge, cast, anvil, chisel (used by the solidity-security and web3-testing skills)
 ( set -e; get https://github.com/foundry-rs/foundry/releases/download/v1.10.1/foundry_v1.10.1_linux_amd64.tar.gz \
