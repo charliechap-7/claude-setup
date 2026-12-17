@@ -43,7 +43,7 @@ pip install -q pytest-cov==7.1.0 hypothesis==6.177.1 anthropic==2.22.0 mcp==2.3.
   dbt-core==1.12.8 dbt-duckdb==1.12.0 jupyter==1.1.1 huggingface_hub==2.8.0 gradio==6.33.1 || fail "python packages"
 
 # --- Tools: Node ---
-npm install -g @playwright/cli@0.1.26 cypress@16.6.0 aws-cdk@2.1151.0 @sveltejs/mcp@0.1.31 firebase-tools@16.0.0 wrangler@4.175.0 || fail "node tools"
+npm install -g @playwright/cli@0.1.26 cypress@16.6.0 aws-cdk@2.1151.0 @sveltejs/mcp@0.1.31 firebase-tools@16.0.0 wrangler@4.175.0 vercel@69.4.0 || fail "node tools"
 
 # --- Tools: Go (go install checks each module against the Go checksum database) ---
 GOBIN=/usr/local/bin go install github.com/cweill/gotests/gotests@v1.10.0 || fail gotests

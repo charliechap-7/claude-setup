@@ -38,7 +38,7 @@ supabase/agent-skills#c9be0e931b7930f7d02126d04774d904c381e7d7 supabase-postgres
 sveltejs/ai-tools#32e081d9b0e5f444bbdfda1cdad6a67a57275692 svelte-code-writer svelte-core-bestpractices
 trailofbits/skills#c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5 modern-cpp mutation-testing property-based-testing
 twostraws/swiftui-agent-skill#f2920b63995263f57b3e198674e89a602efba6d2 swiftui-pro
-vercel-labs/agent-skills#18e8440f8e9eebe072fe1617bf19af957e942a97 vercel-composition-patterns vercel-react-best-practices vercel-react-native-skills web-design-guidelines
+vercel-labs/agent-skills#18e8440f8e9eebe072fe1617bf19af957e942a97 vercel-composition-patterns vercel-react-best-practices vercel-react-native-skills web-design-guidelines deploy-to-vercel vercel-cli-with-tokens vercel-optimize vercel-react-view-transitions writing-guidelines
 vercel-labs/skills#97dc068369c333513f644050f39315cb745d73d4 find-skills
 vercel/ai#478ce7f153a529dd656a92d732ae43407502bcef ai-sdk
 vuejs-ai/skills#198f0cd8f7f9c0a3d9b566ccc16de6677519ee78 vue-best-practices
