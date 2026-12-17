@@ -1,0 +1,35 @@
+# Skills installed in every Claude Code session: <repo> <skill> <skill> ...
+addyosmani/agent-skills api-and-interface-design ci-cd-and-automation code-review-and-quality documentation-and-adrs git-workflow-and-versioning observability-and-instrumentation performance-optimization security-and-hardening
+addyosmani/web-quality-skills accessibility
+affaan-m/ecc rust-testing
+antfu/skills vitest
+anthropics/knowledge-work-plugins testing-strategy
+anthropics/skills frontend-design mcp-builder webapp-testing
+aws/agent-toolkit-for-aws aws-cdk aws-containers aws-iam aws-serverless
+callstackincubator/agent-skills react-native-best-practices
+cloudflare/security-audit-skill security-audit
+currents-dev/playwright-best-practices-skill playwright-best-practices
+cypress-io/ai-toolkit cypress-author
+dbt-labs/dbt-agent-skills adding-dbt-unit-test using-dbt-for-analytics-engineering
+expo/skills expo-native-ui
+fastapi/fastapi fastapi
+flutter/agent-plugins flutter-add-widget-test flutter-apply-architecture-best-practices
+getsentry/skills django-access-review django-perf-review
+github/awesome-copilot create-readme csharp-xunit git-commit java-junit javascript-typescript-jest multi-stage-dockerfile pytest-coverage sql-optimization
+grafana/skills k6 opentelemetry
+hashicorp/agent-skills terraform-style-guide terraform-test
+huggingface/skills huggingface-datasets
+langchain-ai/langchain-skills langchain-build-agent
+mattpocock/skills improve-codebase-architecture tdd
+microsoft/playwright-cli playwright-cli
+obra/superpowers systematic-debugging verification-before-completion
+openai/skills jupyter-notebook
+samber/cc-skills-golang golang-testing
+supabase/agent-skills supabase-postgres-best-practices
+trailofbits/skills mutation-testing property-based-testing
+twostraws/swiftui-agent-skill swiftui-pro
+vercel-labs/agent-skills vercel-composition-patterns vercel-react-best-practices vercel-react-native-skills web-design-guidelines
+vercel-labs/skills find-skills
+vercel/ai ai-sdk
+warpdotdev/common-skills diagnose-ci-failures
+wshobson/agents airflow-dag-patterns helm-chart-scaffolding nodejs-backend-patterns spark-optimization typescript-advanced-types
