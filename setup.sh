@@ -17,6 +17,8 @@ allowed host or non-secret variable, also update the cloud environment.
   (`<repo> <skill> ...`, one repository per line) and tools to its setup.sh, then push.
 - Hosts and environment variables go on the environment itself (update_environment).
 - Run each new step in the session first and see it work; keep it non-fatal (`|| fail <name>`).
+- Node tools that use Node's built-in fetch (such as `npx @sveltejs/mcp`) need `NODE_USE_ENV_PROXY=1`
+  set on the command here; it can't be set on the environment.
 RULES
 
 # --- Skills (user-level, for Claude Code) ---
@@ -31,7 +33,7 @@ pip install -q "playwright==$(node -p "require('playwright/package.json').versio
 pip install -q pytest-cov hypothesis "anthropic>=0.39.0" "mcp>=1.1.0" dbt-core dbt-duckdb jupyter || fail "python packages"
 
 # --- Tools: Node ---
-npm install -g @playwright/cli@latest cypress aws-cdk || fail "playwright-cli/cypress/aws-cdk"
+npm install -g @playwright/cli@latest cypress aws-cdk @sveltejs/mcp || fail "node tools"
 
 # --- Tools: Go ---
 GOBIN=/usr/local/bin go install github.com/cweill/gotests/gotests@latest || fail gotests
