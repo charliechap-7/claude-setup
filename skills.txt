@@ -6,7 +6,7 @@ affaan-m/ecc#212717e508c9a0f30032cda16d192cc5c3fa976b laravel-patterns rust-test
 android/skills#8e780adf75c24cefcd8d0f239c4b9cd0a4227724 jetpack-compose-performance
 angular/angular#11f4c385d91a4178499ce388897159cff30072bc angular-developer
 antfu/skills#33347c73b1227a4e15ee653fc4d617ac2e820b86 vitest
-anthropics/knowledge-work-plugins#f25a35d97b8f776bae5361a19172c4d23b7694d6 metrics-review roadmap-update synthesize-research testing-strategy write-spec customer-escalation draft-outreach journal-entry-prep legal-risk-assessment recruiting-pipeline ticket-triage triage-nda
+anthropics/knowledge-work-plugins#f25a35d97b8f776bae5361a19172c4d23b7694d6 metrics-review roadmap-update synthesize-research testing-strategy write-spec customer-escalation draft-outreach journal-entry-prep legal-risk-assessment recruiting-pipeline ticket-triage triage-nda design-critique incident-response
 anthropics/skills#c82f95bc9d46711013adb11f692bcd915f559ce0 frontend-design mcp-builder webapp-testing doc-coauthoring internal-comms
 apollographql/skills#7bb6475737811c4e20d6cee177d582b091ad44e0 graphql-operations graphql-schema rust-best-practices
 aws/agent-toolkit-for-aws#00984871346280e7766d78cd22c28c2126a4e65f aws-cdk aws-containers aws-iam aws-serverless
@@ -18,7 +18,7 @@ cypress-io/ai-toolkit#677cc05f88812f4b9c987e33b654a64c7c2feb8f cypress-author
 dbt-labs/dbt-agent-skills#b8facde20b7a92c40ce3e6b86b71c4b92aa44040 adding-dbt-unit-test using-dbt-for-analytics-engineering
 expo/skills#c97d6a84c8aac50ce6ba7a61749bccdacfdbfe60 expo-native-ui
 fastapi/fastapi#fa942656050bc6f5db4b0191f8edb54cabc8a7af fastapi
-flutter/agent-plugins#0ffe36981289c0c551426036efe4b0c72cd8717d flutter-add-widget-test flutter-apply-architecture-best-practices
+flutter/agent-plugins#0ffe36981289c0c551426036efe4b0c72cd8717d flutter-add-widget-test flutter-apply-architecture-best-practices flutter-setup-localization
 getsentry/skills#c6bfe453920f579a497019f3b03e8adbf182c32d django-access-review django-perf-review
 github/awesome-copilot#66ba5f9707b703ba5e699f5361e29ec86040b580 create-readme csharp-xunit git-commit java-junit java-springboot javascript-typescript-jest multi-stage-dockerfile pytest-coverage sql-optimization
 grafana/skills#8fb72a527961f05e708f53d2a0500709e12d7970 k6 opentelemetry
@@ -43,6 +43,10 @@ vercel-labs/skills#97dc068369c333513f644050f39315cb745d73d4 find-skills
 vercel/ai#478ce7f153a529dd656a92d732ae43407502bcef ai-sdk
 vuejs-ai/skills#198f0cd8f7f9c0a3d9b566ccc16de6677519ee78 vue-best-practices
 warpdotdev/common-skills#9b5c6382de5459fcb7aeb9a8de4aa9bb9a821e9d diagnose-ci-failures
-wshobson/agents#ec7a90c03fcb6a453bf79e14de611b23d04c1c53 airflow-dag-patterns helm-chart-scaffolding nodejs-backend-patterns spark-optimization tailwind-design-system typescript-advanced-types godot-gdscript-patterns solidity-security web3-testing
+wshobson/agents#ec7a90c03fcb6a453bf79e14de611b23d04c1c53 airflow-dag-patterns helm-chart-scaffolding nodejs-backend-patterns spark-optimization tailwind-design-system typescript-advanced-types godot-gdscript-patterns solidity-security web3-testing postmortem-writing
 jeffallan/claude-skills#1baa9a2c0193cbaf955a175e8415380d41f3803e embedded-systems
 solana-foundation/solana-dev-skill#a21c280e4e4175a496169fd8c63660da1ccf724d solana-dev
+anthropics/claude-plugins-official#03ee161f621d745fa84a4b88e935cebdbf446fd3 claude-md-improver threat-model
+huggingface/skills#a36995947892afcd42e27f168c9d9962f54ff273 hf-cli huggingface-gradio
+remotion-dev/skills#5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a remotion-best-practices
+wordpress/agent-skills#e6d9f2b65f9d18c991c697423268418bf73cd498 wordpress-router wp-block-development wp-plugin-development wp-rest-api
