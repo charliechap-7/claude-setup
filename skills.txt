@@ -43,10 +43,20 @@ vercel-labs/skills#97dc068369c333513f644050f39315cb745d73d4 find-skills
 vercel/ai#478ce7f153a529dd656a92d732ae43407502bcef ai-sdk
 vuejs-ai/skills#198f0cd8f7f9c0a3d9b566ccc16de6677519ee78 vue-best-practices
 warpdotdev/common-skills#9b5c6382de5459fcb7aeb9a8de4aa9bb9a821e9d diagnose-ci-failures
-wshobson/agents#ec7a90c03fcb6a453bf79e14de611b23d04c1c53 airflow-dag-patterns helm-chart-scaffolding nodejs-backend-patterns spark-optimization tailwind-design-system typescript-advanced-types godot-gdscript-patterns solidity-security web3-testing postmortem-writing
+wshobson/agents#ec7a90c03fcb6a453bf79e14de611b23d04c1c53 airflow-dag-patterns helm-chart-scaffolding nodejs-backend-patterns spark-optimization tailwind-design-system typescript-advanced-types godot-gdscript-patterns solidity-security web3-testing postmortem-writing nextjs-app-router-patterns
 jeffallan/claude-skills#1baa9a2c0193cbaf955a175e8415380d41f3803e embedded-systems
 solana-foundation/solana-dev-skill#a21c280e4e4175a496169fd8c63660da1ccf724d solana-dev
 anthropics/claude-plugins-official#03ee161f621d745fa84a4b88e935cebdbf446fd3 claude-md-improver threat-model
 huggingface/skills#a36995947892afcd42e27f168c9d9962f54ff273 hf-cli huggingface-gradio
 remotion-dev/skills#5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a remotion-best-practices
 wordpress/agent-skills#e6d9f2b65f9d18c991c697423268418bf73cd498 wordpress-router wp-block-development wp-plugin-development wp-rest-api
+cloudflare/skills#7d75cd65aafa46b251bbf1eb1ec935a6fd924660 cloudflare
+docker/skills#8dda0341f9789928a2bc94d76b5fa822500ad830 docker-compose-patterns
+dotnet/skills#a1b398b7d779be0037353648ba177c870a26c0f9 analyzing-dotnet-performance dotnet-webapi
+elastic/agent-skills#3b1cc0fb81adfb3e17e4f92fa643f86793b005d4 elasticsearch-esql
+firebase/agent-skills#2b37ae267308d9d608b61ee04de775442c6e6560 firebase-basics
+google/skills#f6a4854842551a6f815708eddffcfdbb7ca9876a google-cloud-recipe-auth google-cloud-recipe-onboarding
+googlechrome/modern-web-guidance#f86bda736bdb4cf7391e097b74adb0c2c8b700d0 chrome-extensions
+kotlin/kotlin-agent-skills#698af2dc51df8052a29284f14e6494805c23989d kotlin-tooling-java-to-kotlin
+microsoft/azure-skills#a3d98746a04f9da6fcf1ec436f007876f6751bbe azure-deploy azure-prepare
+prisma/skills#556883610f4e5e0364c810b280d0cb862666bb30 prisma-cli prisma-client-api
