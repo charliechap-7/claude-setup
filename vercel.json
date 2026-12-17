@@ -1,0 +1,8 @@
+{
+  "headers": [
+    {
+      "source": "/(setup\\.sh|skills\\.txt|README\\.md|SECURITY\\.md)",
+      "headers": [{ "key": "Content-Type", "value": "text/plain; charset=utf-8" }]
+    }
+  ]
+}

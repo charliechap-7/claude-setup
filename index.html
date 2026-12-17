@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>claude-setup</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1c1c1e; --muted:#6b6b70; --bg:#fbfbfa; --card:#fff; --line:#e4e4e0; --accent:#b4532a; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#ececea; --muted:#9a9a9f; --bg:#161618; --card:#1e1e21; --line:#2e2e32; --accent:#e08a5f; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 56px 24px 80px; }
+  h1 { font-size: 2.2rem; margin: 0 0 8px; letter-spacing: -0.02em; }
+  h2 { font-size: 1.15rem; margin: 40px 0 12px; }
+  p.lede { color: var(--muted); font-size: 1.1rem; margin: 0 0 28px; }
+  code { font: 0.9em ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; }
+  a { color: var(--accent); }
+  .files { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+  .files a { display:block; padding:14px 16px; background:var(--card); border:1px solid var(--line); border-radius:8px; text-decoration:none; color:var(--fg); }
+  .files a:hover { border-color: var(--accent); }
+  .files strong { display:block; font-family: ui-monospace, Menlo, monospace; color: var(--accent); }
+  .files span { color: var(--muted); font-size: 0.9rem; }
+  ol, ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  .note { border-left: 3px solid var(--accent); padding: 4px 14px; color: var(--muted); }
+  table { width:100%; border-collapse: collapse; font-size: 0.92rem; }
+  th, td { text-align:left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  td.repo { white-space: nowrap; font-family: ui-monospace, Menlo, monospace; font-size: 0.85rem; }
+  td.repo small { color: var(--muted); }
+  #count { color: var(--muted); font-weight: normal; }
+</style>
+</head>
+<body>
+<main>
+  <h1>claude-setup</h1>
+  <p class="lede">Sets up Claude Code cloud sessions: the skills Claude uses and the command-line tools those skills need.</p>
+
+  <div class="files">
+    <a href="/setup.sh"><strong>setup.sh</strong><span>Installs skills, pinned tools and Claude's standing rule</span></a>
+    <a href="/skills.txt"><strong>skills.txt</strong><span>Skills to install, one repository per line, pinned to a commit</span></a>
+    <a href="https://github.com/charliechap-7/claude-setup"><strong>GitHub</strong><span>Source repository</span></a>
+  </div>
+
+  <h2>How sessions get it</h2>
+  <p>The cloud environment's setup script downloads <code>setup.sh</code> and <code>skills.txt</code> from <strong>one exact commit</strong> of this repository and runs them at the start of every new session. Every step is non-fatal: if one install fails, the rest still run and the session still starts.</p>
+  <p>Because of that, nothing reaches your sessions by itself:</p>
+  <ol>
+    <li>A change is pushed to the repository (Claude does this only when you ask).</li>
+    <li>The environment is pointed at the new commit, which you approve on the environment change card.</li>
+  </ol>
+
+  <h2>Updating</h2>
+  <ul>
+    <li><strong>Add a skill:</strong> add it to <code>skills.txt</code>, on its repository's line or a new line with the commit to pin.</li>
+    <li><strong>Update a skill repository:</strong> review what changed upstream since the pinned commit, then change the commit.</li>
+    <li><strong>Add or update a tool:</strong> add or change its step in <code>setup.sh</code> with a pinned version and, for a download, its SHA-256. Test the step in a session first.</li>
+  </ul>
+  <p class="note"><code>setup.sh</code> runs with full control of each new session's container, so review changes to it like code.</p>
+
+  <h2>Skills <span id="count"></span></h2>
+  <table>
+    <thead><tr><th>Repository</th><th>Skills</th></tr></thead>
+    <tbody id="skills"><tr><td colspan="2">Loading skills.txt…</td></tr></tbody>
+  </table>
+</main>
+<script>
+fetch('/skills.txt').then(r => r.text()).then(text => {
+  const rows = text.split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('#'));
+  const body = document.getElementById('skills');
+  body.textContent = '';
+  let total = 0;
+  for (const line of rows) {
+    const [pinned, ...skills] = line.split(/\s+/);
+    const [repo, commit = ''] = pinned.split('#');
+    total += skills.length;
+    const tr = document.createElement('tr');
+    const tdRepo = document.createElement('td');
+    tdRepo.className = 'repo';
+    const a = document.createElement('a');
+    a.href = 'https://github.com/' + repo + (commit ? '/tree/' + commit : '');
+    a.textContent = repo;
+    const small = document.createElement('small');
+    small.textContent = commit ? ' @' + commit.slice(0, 7) : '';
+    tdRepo.append(a, small);
+    const tdSkills = document.createElement('td');
+    tdSkills.textContent = skills.join(', ');
+    tr.append(tdRepo, tdSkills);
+    body.append(tr);
+  }
+  document.getElementById('count').textContent = '(' + total + ' from ' + rows.length + ' repositories)';
+}).catch(() => {
+  document.getElementById('skills').innerHTML = '<tr><td colspan="2">Could not load skills.txt.</td></tr>';
+});
+</script>
+</body>
+</html>
