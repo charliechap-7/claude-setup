@@ -52,6 +52,8 @@ GOBIN=/usr/local/bin go install helm.sh/helm/v4/cmd/helm@v4.3.3 || fail helm
 
 # --- Tools: .NET (Ubuntu's signed package archive) ---
 ( export DEBIAN_FRONTEND=noninteractive; apt-get update -qq && apt-get install -y -qq dotnet-sdk-10.0 ) || fail dotnet
+# ARM Cortex-M cross compiler (used by the embedded-systems skill)
+DEBIAN_FRONTEND=noninteractive apt-get install -y -qq gcc-arm-none-eabi || fail gcc-arm-none-eabi
 
 # --- Tools: release downloads, each checked against a pinned SHA-256 ---
 T=$(mktemp -d)
@@ -88,6 +90,16 @@ get() { curl -sSfL --retry 3 -o "$3" "$1" && echo "$2  $3" | sha256sum -c --quie
       5a5ecf23529ccf93135bc7e5b0c1cd5126ecf5f2672e22eed1556a0ab74abb87 k6.tgz
     tar xzf k6.tgz; install -m755 k6-v2.4.0-linux-amd64/k6 /usr/local/bin/
   fi ); [ $? -eq 0 ] || fail k6
+
+# Foundry: forge, cast, anvil, chisel (used by the solidity-security and web3-testing skills)
+( set -e; get https://github.com/foundry-rs/foundry/releases/download/v1.10.1/foundry_v1.10.1_linux_amd64.tar.gz \
+    577ba5548f74748c7e75bd324a98084b8812b1a34001b5c9527c832975ad06bc "$T/foundry.tgz"
+  tar xzf "$T/foundry.tgz" -C /usr/local/bin forge cast anvil chisel ); [ $? -eq 0 ] || fail foundry
+
+# Godot, run with --headless (used by the godot-gdscript-patterns skill)
+( set -e; get https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip \
+    df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893 "$T/godot.zip"
+  python3 -m zipfile -e "$T/godot.zip" "$T/godot"; install -m755 "$T/godot/Godot_v4.8-stable_linux.x86_64" /usr/local/bin/godot ); [ $? -eq 0 ] || fail godot
 
 rm -rf "$T"
 echo "setup: done"

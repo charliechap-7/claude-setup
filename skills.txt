@@ -6,8 +6,8 @@ affaan-m/ecc#212717e508c9a0f30032cda16d192cc5c3fa976b laravel-patterns rust-test
 android/skills#8e780adf75c24cefcd8d0f239c4b9cd0a4227724 jetpack-compose-performance
 angular/angular#11f4c385d91a4178499ce388897159cff30072bc angular-developer
 antfu/skills#33347c73b1227a4e15ee653fc4d617ac2e820b86 vitest
-anthropics/knowledge-work-plugins#f25a35d97b8f776bae5361a19172c4d23b7694d6 metrics-review roadmap-update synthesize-research testing-strategy write-spec
-anthropics/skills#c82f95bc9d46711013adb11f692bcd915f559ce0 frontend-design mcp-builder webapp-testing
+anthropics/knowledge-work-plugins#f25a35d97b8f776bae5361a19172c4d23b7694d6 metrics-review roadmap-update synthesize-research testing-strategy write-spec customer-escalation draft-outreach journal-entry-prep legal-risk-assessment recruiting-pipeline ticket-triage triage-nda
+anthropics/skills#c82f95bc9d46711013adb11f692bcd915f559ce0 frontend-design mcp-builder webapp-testing doc-coauthoring internal-comms
 apollographql/skills#7bb6475737811c4e20d6cee177d582b091ad44e0 graphql-operations graphql-schema rust-best-practices
 aws/agent-toolkit-for-aws#00984871346280e7766d78cd22c28c2126a4e65f aws-cdk aws-containers aws-iam aws-serverless
 callstackincubator/agent-skills#59e9d17446a248b21d86f078fcd0bd2d36db1ca4 react-native-best-practices
@@ -43,4 +43,6 @@ vercel-labs/skills#97dc068369c333513f644050f39315cb745d73d4 find-skills
 vercel/ai#478ce7f153a529dd656a92d732ae43407502bcef ai-sdk
 vuejs-ai/skills#198f0cd8f7f9c0a3d9b566ccc16de6677519ee78 vue-best-practices
 warpdotdev/common-skills#9b5c6382de5459fcb7aeb9a8de4aa9bb9a821e9d diagnose-ci-failures
-wshobson/agents#ec7a90c03fcb6a453bf79e14de611b23d04c1c53 airflow-dag-patterns helm-chart-scaffolding nodejs-backend-patterns spark-optimization tailwind-design-system typescript-advanced-types
+wshobson/agents#ec7a90c03fcb6a453bf79e14de611b23d04c1c53 airflow-dag-patterns helm-chart-scaffolding nodejs-backend-patterns spark-optimization tailwind-design-system typescript-advanced-types godot-gdscript-patterns solidity-security web3-testing
+jeffallan/claude-skills#1baa9a2c0193cbaf955a175e8415380d41f3803e embedded-systems
+solana-foundation/solana-dev-skill#a21c280e4e4175a496169fd8c63660da1ccf724d solana-dev
