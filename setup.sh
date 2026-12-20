@@ -41,6 +41,8 @@ done
 pip install -q "playwright==$(node -p "require('playwright/package.json').version")" || fail "python playwright"
 pip install -q pytest-cov==7.1.0 hypothesis==6.177.1 anthropic==2.22.0 mcp==2.3.0 \
   dbt-core==1.12.8 dbt-duckdb==1.12.0 jupyter==1.1.1 huggingface_hub==2.8.0 gradio==6.33.1 || fail "python packages"
+# LightGBM (gradient-boosted trees) for trying stronger models in the trader pipeline
+pip install -q lightgbm==4.6.0 || fail lightgbm
 
 # --- Tools: Node ---
 npm install -g @playwright/cli@0.1.26 cypress@16.6.0 aws-cdk@2.1151.0 @sveltejs/mcp@0.1.31 firebase-tools@16.0.0 wrangler@4.175.0 vercel@69.4.0 || fail "node tools"
